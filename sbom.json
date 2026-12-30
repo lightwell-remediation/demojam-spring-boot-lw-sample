@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:ab67c1e5-00fa-4df9-a439-3686b4f31a76",
+  "serialNumber": "urn:uuid:7ecb3229-ec85-4c9f-a6b1-8ebc332722d9",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:16:03Z",
+    "timestamp": "2026-12-30T16:30:01Z",
     "tools": {
       "components": [
         {
@@ -181,11 +181,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.6.9?package-id=f20ab1957b41a4fb",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00004?package-id=d0fd73101ee61cd8",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-core",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -193,15 +193,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-core:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-core:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "af5d7b622ecd1e8a9b4b98a29a251e6831e5ed99"
+              "content": "2d93c654f66cebd5289f935e3947136634873056"
             }
           ],
           "type": "build-meta"
@@ -226,11 +226,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_core:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_core:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -246,16 +246,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9?package-id=d5ff792f59dfa6fb",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00004?package-id=040c72c50e0c3cd4",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-frontend-jaxrs",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -263,15 +263,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "37f79f95c073ac637618ee0c875c4f369f5984c6"
+              "content": "a0b43ac3c9231777cd132d38cce4cd61888e1df3"
             }
           ],
           "type": "build-meta"
@@ -296,15 +296,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:jaxrs:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -320,16 +320,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9?package-id=cc503e96b88eeaa3",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00004?package-id=a7053d36cd1c9a95",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-client",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -337,15 +337,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "51f86be9a6bb61d814f781da2fccf85a35db7422"
+              "content": "0e2c05c37cf102f586cdec3cfab302b5d17e7173"
             }
           ],
           "type": "build-meta"
@@ -370,11 +370,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -390,16 +390,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9?package-id=60acb7bdbbded0b9",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00004?package-id=3254361e2e814a83",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-json-basic",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -407,15 +407,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-json-basic:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-json-basic:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "6c4477d8f4185d4625eaf837c5de482c6b6bfa33"
+              "content": "dd637f9765ea8f44771999599eb855279663704e"
             }
           ],
           "type": "build-meta"
@@ -440,11 +440,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_json_basic:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_json_basic:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -460,16 +460,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9?package-id=ba608e0a2e10d729",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00004?package-id=c0f205ad0236baeb",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -477,15 +477,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "6985722d268bd2d5b6d210974cbe0fc748122a0b"
+              "content": "83b9c465ba880c2d709a07257c8ecfa779628948"
             }
           ],
           "type": "build-meta"
@@ -510,11 +510,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -530,16 +530,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9?package-id=107c9a03a1b39d60",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00004?package-id=d535d2b87a2018a2",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose-jaxrs",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -547,15 +547,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose-jaxrs:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose-jaxrs:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "8eccaeea741bc8d15cde3f141f371c2f0abf5af8"
+              "content": "970fe23f128e8e2eb2c8d4a0dfc775c84bafc8a5"
             }
           ],
           "type": "build-meta"
@@ -580,11 +580,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose_jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose_jaxrs:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -600,16 +600,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9?package-id=1ff98bcdbb60ab00",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00004?package-id=1a2d01af5e402402",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-oauth2",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -617,15 +617,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-oauth2:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-oauth2:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "ebadb82979f52505d7daf1298575df460569912f"
+              "content": "fc1dd43ffb4a72b8b25e818e0bb1fe2a1f9bb5a6"
             }
           ],
           "type": "build-meta"
@@ -650,11 +650,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_oauth2:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_oauth2:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -670,16 +670,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9?package-id=087afbc9c6cff66b",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00004?package-id=55bca3df997990a8",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-security",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -687,15 +687,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-security:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-security:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "40dd1e964155833e5fe5a0e1366f994be79af108"
+              "content": "91532d23072822cecda433cba620c58365b0cf3f"
             }
           ],
           "type": "build-meta"
@@ -720,11 +720,11 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_security:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_security:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -740,16 +740,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-3.6.9.rhlw-00004.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9?package-id=b02c8ce0c6e02677",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00004?package-id=d497ebd51b997d8d",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-transports-http",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00004",
       "licenses": [
         {
           "license": {
@@ -757,15 +757,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:3.6.9.rhlw-00004:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00004",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "542b9958dad5425660d632ae83d3015f603b7bba"
+              "content": "2506b7fa6b22c55cd341b7f49a11e6f0ea841d3f"
             }
           ],
           "type": "build-meta"
@@ -790,15 +790,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:http:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:http:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00004:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -814,7 +814,7 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-3.6.9.rhlw-00004.jar"
         }
       ]
     },
@@ -840,7 +840,7 @@
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "26bb8799ceb026b671604d0eba9a34e62fd2a3ed"
+              "content": "e72300c754ddb652b9ac69e194420f633ef34c4a"
             }
           ],
           "type": "build-meta"
@@ -9873,11 +9873,11 @@
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "26bb8799ceb026b671604d0eba9a34e62fd2a3ed"
+          "content": "e72300c754ddb652b9ac69e194420f633ef34c4a"
         },
         {
           "alg": "SHA-256",
-          "content": "f8f917ef7c7a238f7928c07d66ee6444bf2644c7f475f827ef8c5e3d479886df"
+          "content": "4dccb5127ba1f4f639591f84fb9d0e5926c2a972dc22de6db1a2198daae76519"
         }
       ]
     }
@@ -9922,15 +9922,15 @@
         "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@1.4.2?package-id=980fdddf0a0a2eb7",
         "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@2.3.3?package-id=e79e97c5f63d4163",
         "pkg:maven/org.apache.commons/commons-lang3@3.12.0?package-id=12caab98c41962d4",
-        "pkg:maven/org.apache.cxf/cxf-core@3.6.9?package-id=f20ab1957b41a4fb",
-        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9?package-id=d5ff792f59dfa6fb",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9?package-id=cc503e96b88eeaa3",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9?package-id=60acb7bdbbded0b9",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9?package-id=107c9a03a1b39d60",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9?package-id=ba608e0a2e10d729",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9?package-id=1ff98bcdbb60ab00",
-        "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9?package-id=087afbc9c6cff66b",
-        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9?package-id=b02c8ce0c6e02677",
+        "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00004?package-id=d0fd73101ee61cd8",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00004?package-id=040c72c50e0c3cd4",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00004?package-id=a7053d36cd1c9a95",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00004?package-id=3254361e2e814a83",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00004?package-id=d535d2b87a2018a2",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00004?package-id=c0f205ad0236baeb",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00004?package-id=1a2d01af5e402402",
+        "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00004?package-id=55bca3df997990a8",
+        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00004?package-id=d497ebd51b997d8d",
         "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.2?package-id=8c58118e1daae2f8",
         "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.17.2?package-id=532f83d316e1ce8f",
         "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.83?package-id=2ee07c3bda1ac222",
