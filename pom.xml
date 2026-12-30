@@ -13,7 +13,7 @@
 
     <groupId>com.redhat.lightwell</groupId>
     <artifactId>demojam-spring-boot-lw-sample</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.1.55eef6b-SNAPSHOT</version>
     <name>demojam-spring-boot-lw-sample</name>
     <description>Simple Spring Boot proof of concept</description>
 
@@ -39,7 +39,7 @@
         <dependency>
             <groupId>org.apache.cxf</groupId>
             <artifactId>cxf-rt-rs-security-oauth2</artifactId>
-            <version>3.6.9</version>
+            <version>3.6.9.rhlw-00003</version>
         </dependency>
         <!-- Springframework dependencies -->
         <dependency>
