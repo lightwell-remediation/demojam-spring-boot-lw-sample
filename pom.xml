@@ -13,7 +13,7 @@
 
     <groupId>com.redhat.lightwell</groupId>
     <artifactId>demojam-spring-boot-lw-sample</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.1.d7393ab-SNAPSHOT</version>
     <name>demojam-spring-boot-lw-sample</name>
     <description>Simple Spring Boot proof of concept</description>
 
