@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:ab67c1e5-00fa-4df9-a439-3686b4f31a76",
+  "serialNumber": "urn:uuid:f6320497-9e90-4b3d-89d3-090ebd698a45",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:16:03Z",
+    "timestamp": "2026-12-30T16:49:08Z",
     "tools": {
       "components": [
         {
@@ -17,15 +17,15 @@
       ]
     },
     "component": {
-      "bom-ref": "7101805dc6063a57",
+      "bom-ref": "37964cd34a4755af",
       "type": "application",
       "name": "demojam-spring-boot-lw-sample",
-      "version": "0.0.1-SNAPSHOT"
+      "version": "0.0.1.55eef6b-SNAPSHOT"
     }
   },
   "components": [
     {
-      "bom-ref": "pkg:maven/com.fasterxml/classmate@1.5.1?package-id=72c66f70b09f9c37",
+      "bom-ref": "pkg:maven/com.fasterxml/classmate@1.5.1?package-id=c0509b6674add144",
       "type": "library",
       "group": "com.fasterxml",
       "name": "classmate",
@@ -90,7 +90,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -102,12 +102,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/classmate-1.5.1.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/classmate-1.5.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0?package-id=12caab98c41962d4",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-lang3@3.12.0?package-id=3ba04fd6716701cf",
       "type": "library",
       "group": "org.apache.commons",
       "name": "commons-lang3",
@@ -164,7 +164,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -176,16 +176,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/commons-lang3-3.12.0.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/commons-lang3-3.12.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.6.9?package-id=f20ab1957b41a4fb",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00003?package-id=dfff30340f08e80c",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-core",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -193,15 +193,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-core:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-core:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "af5d7b622ecd1e8a9b4b98a29a251e6831e5ed99"
+              "content": "336e4035d73b4bf9734e88ea4a37057ebd74d54e"
             }
           ],
           "type": "build-meta"
@@ -226,15 +226,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_core:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_core:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -246,16 +246,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9?package-id=d5ff792f59dfa6fb",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00003?package-id=ce26ae248e2865a7",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-frontend-jaxrs",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -263,15 +263,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-frontend-jaxrs:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "37f79f95c073ac637618ee0c875c4f369f5984c6"
+              "content": "22329662d84cbb6e7f60677a10d4c0bbf91e5ddd"
             }
           ],
           "type": "build-meta"
@@ -296,19 +296,19 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_frontend_jaxrs:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:jaxrs:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -320,16 +320,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9?package-id=cc503e96b88eeaa3",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00003?package-id=042ec848e383cb89",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-client",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -337,15 +337,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-client:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "51f86be9a6bb61d814f781da2fccf85a35db7422"
+              "content": "3871a62f92be580e8beb525eb919fd6e5a6b01bd"
             }
           ],
           "type": "build-meta"
@@ -370,15 +370,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_client:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -390,16 +390,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9?package-id=60acb7bdbbded0b9",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00003?package-id=713609c305cb69f8",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-json-basic",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -407,15 +407,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-json-basic:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-json-basic:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "6c4477d8f4185d4625eaf837c5de482c6b6bfa33"
+              "content": "b54f7e8c93ba64e62d2c7a3c2fbd2b513303d4cb"
             }
           ],
           "type": "build-meta"
@@ -440,15 +440,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_json_basic:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_json_basic:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -460,16 +460,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9?package-id=ba608e0a2e10d729",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00003?package-id=17b7b3f1145b5114",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -477,15 +477,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "6985722d268bd2d5b6d210974cbe0fc748122a0b"
+              "content": "53fb80265b13f1b3e3093791f38b836200f4c685"
             }
           ],
           "type": "build-meta"
@@ -510,15 +510,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -530,16 +530,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9?package-id=107c9a03a1b39d60",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00003?package-id=9c083af6c5e0577c",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose-jaxrs",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -547,15 +547,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose-jaxrs:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-jose-jaxrs:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "8eccaeea741bc8d15cde3f141f371c2f0abf5af8"
+              "content": "75db57dbfd7f6dbf87e8890c84e14edf1cb758c8"
             }
           ],
           "type": "build-meta"
@@ -580,15 +580,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose_jaxrs:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_jose_jaxrs:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -600,16 +600,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9?package-id=1ff98bcdbb60ab00",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00003?package-id=6d713d5703537143",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-oauth2",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -617,15 +617,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-oauth2:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-rs-security-oauth2:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "ebadb82979f52505d7daf1298575df460569912f"
+              "content": "3dd86b4d56f026c659a894c25ee89fd1a7d8cd1c"
             }
           ],
           "type": "build-meta"
@@ -650,15 +650,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_oauth2:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_rs_security_oauth2:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -670,16 +670,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9?package-id=087afbc9c6cff66b",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00003?package-id=b03edf96c7ae06ce",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-security",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -687,15 +687,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-security:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-security:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "40dd1e964155833e5fe5a0e1366f994be79af108"
+              "content": "2c173f1d7350cc9b46b559965b9eaaadb7842db4"
             }
           ],
           "type": "build-meta"
@@ -720,15 +720,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_security:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_security:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -740,16 +740,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9?package-id=b02c8ce0c6e02677",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00003?package-id=66f806000f091eac",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-transports-http",
-      "version": "3.6.9",
+      "version": "3.6.9.rhlw-00003",
       "licenses": [
         {
           "license": {
@@ -757,15 +757,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:3.6.9:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9",
+      "cpe": "cpe:2.3:a:apache:cxf-rt-transports-http:3.6.9.rhlw-00003:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00003",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "542b9958dad5425660d632ae83d3015f603b7bba"
+              "content": "ab726b108caa11c0e48a587677c5c717f66803f8"
             }
           ],
           "type": "build-meta"
@@ -790,19 +790,19 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf_rt_transports_http:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:http:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:http:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:apache:cxf:3.6.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:apache:cxf:3.6.9.rhlw-00003:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -814,16 +814,16 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-3.6.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-3.6.9.rhlw-00003.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1-SNAPSHOT?package-id=1de0cda7368e4ba8",
+      "bom-ref": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1.55eef6b-SNAPSHOT?package-id=da36a5a61e31ea44",
       "type": "library",
       "group": "com.redhat.lightwell",
       "name": "demojam-spring-boot-lw-sample",
-      "version": "0.0.1-SNAPSHOT",
+      "version": "0.0.1.55eef6b-SNAPSHOT",
       "licenses": [
         {
           "license": {
@@ -832,15 +832,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:org.springframework.boot.loader.JarLauncher:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1-SNAPSHOT",
+      "cpe": "cpe:2.3:a:org.springframework.boot.loader.JarLauncher:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1.55eef6b-SNAPSHOT",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "26bb8799ceb026b671604d0eba9a34e62fd2a3ed"
+              "content": "941b58f11590c5b2467008dc69452ca01effc1a8"
             }
           ],
           "type": "build-meta"
@@ -865,147 +865,147 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot.loader.JarLauncher:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot.loader.JarLauncher:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot-lw-sample:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot-lw-sample:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot-lw-sample:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot-lw-sample:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot_lw_sample:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot_lw_sample:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot_lw_sample:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot_lw_sample:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot-lw:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot-lw:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot-lw:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot-lw:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot_lw:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot_lw:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot_lw:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot_lw:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:com.redhat.lightwell:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:com.redhat.lightwell:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:com.redhat.lightwell:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:com.redhat.lightwell:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring-boot:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring-boot:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring_boot:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring_boot:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:springframework:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:springframework:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:springframework:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:springframework:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam-spring:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam-spring:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam_spring:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam_spring:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:JarLauncher:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:JarLauncher:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:JarLauncher:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:JarLauncher:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:lightwell:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:lightwell:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:lightwell:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:lightwell:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:demojam:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:demojam:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:loader:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:loader:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:loader:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:loader:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:redhat:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:redhat:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:redhat:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:redhat:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:boot:demojam-spring-boot-lw-sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:boot:demojam-spring-boot-lw-sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:boot:demojam_spring_boot_lw_sample:0.0.1-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:boot:demojam_spring_boot_lw_sample:0.0.1.55eef6b-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1017,12 +1017,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final?package-id=4ba2ba8871c32057",
+      "bom-ref": "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final?package-id=67070be28b28adb4",
       "type": "library",
       "group": "org.hibernate.validator",
       "name": "hibernate-validator",
@@ -1123,7 +1123,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1135,12 +1135,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/hibernate-validator-6.2.5.Final.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/hibernate-validator-6.2.5.Final.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=0158e8d921332e31",
+      "bom-ref": "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=55f2ed1459f3e77f",
       "type": "library",
       "group": "com.sun.xml.bind.jaxb",
       "name": "isorelax",
@@ -1194,7 +1194,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1206,12 +1206,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar:com.sun.xml.bind.jaxb:isorelax"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar:com.sun.xml.bind.jaxb:isorelax"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.istack/istack-commons-runtime@3.0.12?package-id=4a6ff63e7dbc5e9e",
+      "bom-ref": "pkg:maven/com.sun.istack/istack-commons-runtime@3.0.12?package-id=9257af7c93fa37ed",
       "type": "library",
       "group": "com.sun.istack",
       "name": "istack-commons-runtime",
@@ -1512,7 +1512,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1524,12 +1524,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/istack-commons-runtime-3.0.12.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/istack-commons-runtime-3.0.12.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5?package-id=e10802194689bc6d",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5?package-id=d75fdd298af89ce1",
       "type": "library",
       "group": "com.fasterxml.jackson.core",
       "name": "jackson-annotations",
@@ -1666,7 +1666,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1678,12 +1678,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-annotations-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-annotations-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5?package-id=eb393682b0b408ca",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5?package-id=26c490ae009bab4c",
       "type": "library",
       "group": "com.fasterxml.jackson.core",
       "name": "jackson-core",
@@ -1852,7 +1852,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1864,12 +1864,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-core-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-core-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5?package-id=2028372e736ed45e",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5?package-id=3b04e37d32ddc551",
       "type": "library",
       "group": "com.fasterxml.jackson.core",
       "name": "jackson-databind",
@@ -2006,7 +2006,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2018,12 +2018,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-databind-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-databind-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.13.5?package-id=306217cd797fbcc3",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.13.5?package-id=b27483e5221ba818",
       "type": "library",
       "group": "com.fasterxml.jackson.dataformat",
       "name": "jackson-dataformat-yaml",
@@ -2172,7 +2172,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2184,12 +2184,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-dataformat-yaml-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-dataformat-yaml-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.13.5?package-id=1c4bacd725c76fd5",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.13.5?package-id=17b03011dbbca6f1",
       "type": "library",
       "group": "com.fasterxml.jackson.datatype",
       "name": "jackson-datatype-jdk8",
@@ -2362,7 +2362,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2374,12 +2374,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-datatype-jdk8-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-datatype-jdk8-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.13.5?package-id=18924c56d213a5c8",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.13.5?package-id=8208521222e6461d",
       "type": "library",
       "group": "com.fasterxml.jackson.datatype",
       "name": "jackson-datatype-jsr310",
@@ -2552,7 +2552,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2564,12 +2564,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-datatype-jsr310-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-datatype-jsr310-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-base@2.13.5?package-id=9493f56f8d16b4f7",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-base@2.13.5?package-id=f9b630c73eceeda8",
       "type": "library",
       "group": "com.fasterxml.jackson.jakarta.rs",
       "name": "jackson-jakarta-rs-base",
@@ -2754,7 +2754,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2766,12 +2766,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-jakarta-rs-base-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-jakarta-rs-base-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-json-provider@2.21.1?package-id=b800962bde4c774a",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-json-provider@2.21.1?package-id=8f22b385658afd86",
       "type": "library",
       "group": "com.fasterxml.jackson.jakarta.rs",
       "name": "jackson-jakarta-rs-json-provider",
@@ -2980,7 +2980,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2992,12 +2992,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-jakarta-rs-json-provider-2.21.1.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-jakarta-rs-json-provider-2.21.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations@2.13.5?package-id=212c6131d3282cc5",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations@2.13.5?package-id=13cf54f9a81ce468",
       "type": "library",
       "group": "com.fasterxml.jackson.module",
       "name": "jackson-module-jakarta-xmlbind-annotations",
@@ -3194,7 +3194,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3206,12 +3206,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-module-jakarta-xmlbind-annotations-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-module-jakarta-xmlbind-annotations-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.13.5?package-id=4412c5efb845c2f9",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.13.5?package-id=843e87e6fa557e2d",
       "type": "library",
       "group": "com.fasterxml.jackson.module",
       "name": "jackson-module-parameter-names",
@@ -3384,7 +3384,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3396,12 +3396,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-module-parameter-names-2.13.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jackson-module-parameter-names-2.13.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.activation/jakarta.activation@1.2.2?package-id=16df9097043c4fe3",
+      "bom-ref": "pkg:maven/com.sun.activation/jakarta.activation@1.2.2?package-id=e90a001e7209321d",
       "type": "library",
       "group": "com.sun.activation",
       "name": "jakarta.activation",
@@ -3550,7 +3550,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3562,12 +3562,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-1.2.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-1.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@1.2.2?package-id=b79777987196a76d",
+      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@1.2.2?package-id=6839b66a41ca9531",
       "type": "library",
       "group": "jakarta.activation",
       "name": "jakarta.activation-api",
@@ -3716,7 +3716,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3728,12 +3728,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-api-1.2.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-api-1.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@1.3.5?package-id=4dce6e49faf6614b",
+      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@1.3.5?package-id=f95dfd1e9e351e14",
       "type": "library",
       "group": "jakarta.annotation",
       "name": "jakarta.annotation-api",
@@ -3828,7 +3828,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3840,12 +3840,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.annotation-api-1.3.5.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.annotation-api-1.3.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.jws/jakarta.jws-api@2.1.0?package-id=f91dc74f6fdab941",
+      "bom-ref": "pkg:maven/jakarta.jws/jakarta.jws-api@2.1.0?package-id=b02d8d52b5e12b4d",
       "type": "library",
       "group": "jakarta.jws",
       "name": "jakarta.jws-api",
@@ -3982,7 +3982,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3994,12 +3994,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.jws-api-2.1.0.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.jws-api-2.1.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2?package-id=4660ba2a2f1e7e08",
+      "bom-ref": "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2?package-id=3bd4954d45cc4047",
       "type": "library",
       "group": "jakarta.validation",
       "name": "jakarta.validation-api",
@@ -4112,7 +4112,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4124,12 +4124,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.validation-api-2.0.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.validation-api-2.0.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@2.1.6?package-id=b57d8acc60d9fcb2",
+      "bom-ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@2.1.6?package-id=a95f5540e77db71b",
       "type": "library",
       "group": "jakarta.ws.rs",
       "name": "jakarta.ws.rs-api",
@@ -4208,7 +4208,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4220,12 +4220,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.ws.rs-api-2.1.6.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.ws.rs-api-2.1.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@2.3.3?package-id=2c8092a2aa8a4fd5",
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@2.3.3?package-id=f62ca87556c0ae2c",
       "type": "library",
       "group": "jakarta.xml.bind",
       "name": "jakarta.xml.bind-api",
@@ -4306,7 +4306,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4318,12 +4318,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.bind-api-2.3.3.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.bind-api-2.3.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@1.4.2?package-id=980fdddf0a0a2eb7",
+      "bom-ref": "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@1.4.2?package-id=6f3381b84b8430e0",
       "type": "library",
       "group": "jakarta.xml.soap",
       "name": "jakarta.xml.soap-api",
@@ -4460,7 +4460,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4472,12 +4472,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.soap-api-1.4.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.soap-api-1.4.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@2.3.3?package-id=e79e97c5f63d4163",
+      "bom-ref": "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@2.3.3?package-id=fc684d3ef492b8f5",
       "type": "library",
       "group": "jakarta.xml.ws",
       "name": "jakarta.xml.ws-api",
@@ -4614,7 +4614,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4626,12 +4626,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.ws-api-2.3.3.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.ws-api-2.3.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@2.3.9?package-id=ca8647a19c424ba1",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@2.3.9?package-id=f1e204ab974361d2",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "jaxb-runtime",
@@ -4896,7 +4896,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4908,12 +4908,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jaxb-runtime-2.3.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jaxb-runtime-2.3.9.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final?package-id=171f9df95f468354",
+      "bom-ref": "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final?package-id=847a7b6012673fda",
       "type": "library",
       "group": "org.jboss.logging",
       "name": "jboss-logging",
@@ -5062,7 +5062,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5074,12 +5074,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jboss-logging-3.4.3.Final.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jboss-logging-3.4.3.Final.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@1.7.36?package-id=8c2e4686dec26ab7",
+      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@1.7.36?package-id=a36510aceda0205d",
       "type": "library",
       "group": "org.slf4j",
       "name": "jul-to-slf4j",
@@ -5177,7 +5177,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5189,12 +5189,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/jul-to-slf4j-1.7.36.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/jul-to-slf4j-1.7.36.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.2?package-id=8c58118e1daae2f8",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.2?package-id=833c66e5688da496",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-api",
@@ -5251,7 +5251,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5263,12 +5263,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/log4j-api-2.17.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/log4j-api-2.17.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.17.2?package-id=532f83d316e1ce8f",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.17.2?package-id=8346f9de186e8b67",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-to-slf4j",
@@ -5329,7 +5329,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5341,12 +5341,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/log4j-to-slf4j-2.17.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/log4j-to-slf4j-2.17.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.2.12?package-id=cbb33f51f2d7e5bf",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.2.12?package-id=0252b641dbd001a9",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-classic",
@@ -5416,7 +5416,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5428,12 +5428,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/logback-classic-1.2.12.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/logback-classic-1.2.12.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.2.12?package-id=e049015521716212",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.2.12?package-id=e9290f919938b674",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-core",
@@ -5503,7 +5503,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5515,12 +5515,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/logback-core-1.2.12.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/logback-core-1.2.12.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.xml.messaging.saaj/saaj-impl@1.5.3?package-id=e833c5c2f63b332f",
+      "bom-ref": "pkg:maven/com.sun.xml.messaging.saaj/saaj-impl@1.5.3?package-id=b4f493a4edfc3142",
       "type": "library",
       "group": "com.sun.xml.messaging.saaj",
       "name": "saaj-impl",
@@ -5737,7 +5737,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5749,12 +5749,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/saaj-impl-1.5.3.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/saaj-impl-1.5.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36?package-id=cb9505f97a710cd7",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36?package-id=5f3fc466663d8e4a",
       "type": "library",
       "group": "org.slf4j",
       "name": "slf4j-api",
@@ -5828,7 +5828,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5840,12 +5840,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/slf4j-api-1.7.36.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/slf4j-api-1.7.36.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.30?package-id=43c40bbf3184fee9",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@1.30?package-id=8138a7c8e3c31d29",
       "type": "library",
       "group": "org.yaml",
       "name": "snakeyaml",
@@ -5902,7 +5902,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -5914,12 +5914,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/snakeyaml-1.30.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/snakeyaml-1.30.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-aop@5.3.31?package-id=ec2ce02256fb103b",
+      "bom-ref": "pkg:maven/org.springframework/spring-aop@5.3.31?package-id=d94837a1684ffcad",
       "type": "library",
       "name": "spring-aop",
       "version": "5.3.31",
@@ -6004,16 +6004,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-aop-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-aop-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.31?package-id=a227d2fbbdfc701c",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.31?package-id=711e6f9ee849ebb6",
       "type": "library",
       "name": "spring-beans",
       "version": "5.3.31",
@@ -6098,16 +6098,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-beans-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-beans-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot@2.7.18?package-id=c0e79ee2f50f094d",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot@2.7.18?package-id=5500942637cbe93a",
       "type": "library",
       "name": "spring-boot",
       "version": "2.7.18",
@@ -6219,16 +6219,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-2.7.18.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-2.7.18.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.7.18?package-id=b6c3080d56464cd6",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.7.18?package-id=7a7b6bd409a0de0c",
       "type": "library",
       "name": "spring-boot-autoconfigure",
       "version": "2.7.18",
@@ -6364,16 +6364,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-autoconfigure-2.7.18.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-autoconfigure-2.7.18.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-jarmode-layertools@2.7.18?package-id=f64fe856a5e49a3c",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-jarmode-layertools@2.7.18?package-id=742d19101886a340",
       "type": "library",
       "name": "spring-boot-jarmode-layertools",
       "version": "2.7.18",
@@ -6533,16 +6533,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jarmode-layertools-2.7.18.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jarmode-layertools-2.7.18.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-context@5.3.31?package-id=31a07c2dd371ad20",
+      "bom-ref": "pkg:maven/org.springframework/spring-context@5.3.31?package-id=6e9b639cc612c9fd",
       "type": "library",
       "name": "spring-context",
       "version": "5.3.31",
@@ -6627,16 +6627,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-context-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-context-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.18?package-id=eeb28718166fd7de",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.18?package-id=90e830489a9b8776",
       "type": "library",
       "name": "spring-core",
       "version": "5.3.18",
@@ -6905,16 +6905,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-core-5.3.18.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-core-5.3.18.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.31?package-id=9b4735d3408e90c2",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.31?package-id=b1790718ae620862",
       "type": "library",
       "name": "spring-expression",
       "version": "5.3.31",
@@ -6999,16 +6999,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-expression-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-expression-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-jcl@5.3.31?package-id=a93729ee965637d6",
+      "bom-ref": "pkg:maven/org.springframework/spring-jcl@5.3.31?package-id=73d935c374a179c9",
       "type": "library",
       "name": "spring-jcl",
       "version": "5.3.31",
@@ -7093,16 +7093,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-jcl-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-jcl-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-oxm@5.3.31?package-id=c03bdf9711fc595e",
+      "bom-ref": "pkg:maven/org.springframework/spring-oxm@5.3.31?package-id=6fddb326c8fac65b",
       "type": "library",
       "name": "spring-oxm",
       "version": "5.3.31",
@@ -7187,16 +7187,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-oxm-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-oxm-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.security/spring-security-core@5.7.11?package-id=c7ddad1c585f313e",
+      "bom-ref": "pkg:maven/org.springframework.security/spring-security-core@5.7.11?package-id=b3d1fc8564fa059b",
       "type": "library",
       "name": "spring-security-core",
       "version": "5.7.11",
@@ -7381,16 +7381,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-security-core-5.7.11.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-security-core-5.7.11.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.security/spring-security-crypto@5.7.11?package-id=83d832ded284329b",
+      "bom-ref": "pkg:maven/org.springframework.security/spring-security-crypto@5.7.11?package-id=8661a80fbefec4c0",
       "type": "library",
       "name": "spring-security-crypto",
       "version": "5.7.11",
@@ -7527,16 +7527,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-security-crypto-5.7.11.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-security-crypto-5.7.11.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-web@5.3.31?package-id=8575adc82c1fd254",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@5.3.31?package-id=28a94a0f40b81d48",
       "type": "library",
       "name": "spring-web",
       "version": "5.3.31",
@@ -7621,16 +7621,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-web-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-web-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.31?package-id=f69f1e8f0205f593",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.31?package-id=c4fd51d41cbc39db",
       "type": "library",
       "name": "spring-webmvc",
       "version": "5.3.31",
@@ -7715,16 +7715,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-webmvc-5.3.31.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-webmvc-5.3.31.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8?package-id=ccf54246e96ba681",
+      "bom-ref": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8?package-id=aeb46cc55e7c8f9c",
       "type": "library",
       "group": "org.springframework.ws",
       "name": "spring-ws-core",
@@ -7830,7 +7830,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -7842,12 +7842,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-ws-core-3.1.8.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-ws-core-3.1.8.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.ws/spring-xml@3.1.8?package-id=9af472570c2f65d3",
+      "bom-ref": "pkg:maven/org.springframework.ws/spring-xml@3.1.8?package-id=cd0b0004128306e5",
       "type": "library",
       "group": "org.springframework.ws",
       "name": "spring-xml",
@@ -7937,7 +7937,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -7949,12 +7949,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-xml-3.1.8.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/spring-xml-3.1.8.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-common@1.7.0?package-id=235daa00481d4eb5",
+      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-common@1.7.0?package-id=28d71339cda3e854",
       "type": "library",
       "group": "org.springdoc",
       "name": "springdoc-openapi-common",
@@ -8103,7 +8103,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8115,12 +8115,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-common-1.7.0.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-common-1.7.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-ui@1.7.0?package-id=37f315410255d19e",
+      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-ui@1.7.0?package-id=518de865cc5da3a9",
       "type": "library",
       "group": "org.springdoc",
       "name": "springdoc-openapi-ui",
@@ -8269,7 +8269,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8281,12 +8281,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-ui-1.7.0.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-ui-1.7.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-webmvc-core@1.7.0?package-id=042275e28adc398e",
+      "bom-ref": "pkg:maven/org.springdoc/springdoc-openapi-webmvc-core@1.7.0?package-id=7b9031fa93535d7b",
       "type": "library",
       "group": "org.springdoc",
       "name": "springdoc-openapi-webmvc-core",
@@ -8471,7 +8471,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8483,12 +8483,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-webmvc-core-1.7.0.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/springdoc-openapi-webmvc-core-1.7.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.jvnet.staxex/stax-ex@1.8.3?package-id=b40d895ff8a7fced",
+      "bom-ref": "pkg:maven/org.jvnet.staxex/stax-ex@1.8.3?package-id=80f7d4616c7a20bd",
       "type": "library",
       "group": "org.jvnet.staxex",
       "name": "stax-ex",
@@ -8625,7 +8625,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8637,12 +8637,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/stax-ex-1.8.3.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/stax-ex-1.8.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?package-id=8802d07d08edb1b7",
+      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?package-id=936e47c05fe4078c",
       "type": "library",
       "group": "org.codehaus.woodstox",
       "name": "stax2-api",
@@ -8763,7 +8763,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8775,12 +8775,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/stax2-api-4.2.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/stax2-api-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-annotations@2.2.9?package-id=fa8548df43a94566",
+      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-annotations@2.2.9?package-id=6a35f43da88729b5",
       "type": "library",
       "group": "io.swagger.core.v3",
       "name": "swagger-annotations",
@@ -8877,7 +8877,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -8889,12 +8889,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/swagger-annotations-2.2.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/swagger-annotations-2.2.9.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-core@2.2.9?package-id=bf12ede1fdf4fd9c",
+      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-core@2.2.9?package-id=d19b487bc9c74889",
       "type": "library",
       "group": "io.swagger.core.v3",
       "name": "swagger-core",
@@ -9019,7 +9019,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9031,12 +9031,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/swagger-core-2.2.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/swagger-core-2.2.9.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-models@2.2.9?package-id=34438b22041c48b3",
+      "bom-ref": "pkg:maven/io.swagger.core.v3/swagger-models@2.2.9?package-id=805533949848f17d",
       "type": "library",
       "group": "io.swagger.core.v3",
       "name": "swagger-models",
@@ -9133,7 +9133,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9145,12 +9145,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/swagger-models-2.2.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/swagger-models-2.2.9.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.webjars/swagger-ui@4.18.2?package-id=9d7af4e5c59a8a48",
+      "bom-ref": "pkg:maven/org.webjars/swagger-ui@4.18.2?package-id=41b36a17d4b52c4a",
       "type": "library",
       "group": "org.webjars",
       "name": "swagger-ui",
@@ -9263,7 +9263,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9275,12 +9275,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/swagger-ui-4.18.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/swagger-ui-4.18.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.83?package-id=2ee07c3bda1ac222",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.83?package-id=90e231b7560f9f75",
       "type": "library",
       "name": "tomcat-embed-core",
       "version": "9.0.83",
@@ -9336,16 +9336,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-core-9.0.83.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-core-9.0.83.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@9.0.83?package-id=3a91734d5300243d",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@9.0.83?package-id=b34fc29cc9d4377e",
       "type": "library",
       "name": "tomcat-embed-el",
       "version": "9.0.83",
@@ -9401,16 +9401,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-el-9.0.83.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-el-9.0.83.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@9.0.83?package-id=65430fe084c15ea8",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@9.0.83?package-id=a06f78c92d5e8c02",
       "type": "library",
       "name": "tomcat-embed-websocket",
       "version": "9.0.83",
@@ -9466,16 +9466,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-websocket-9.0.83.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-websocket-9.0.83.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@2.3.9?package-id=6788556433b07eaa",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@2.3.9?package-id=7d3de568d46a9955",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "txw2",
@@ -9568,7 +9568,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9580,12 +9580,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/txw2-2.3.9.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/txw2-2.3.9.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=c0406846bedd9cad",
+      "bom-ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=0aa44c62652681e5",
       "type": "library",
       "group": "com.fasterxml.woodstox",
       "name": "woodstox-core",
@@ -9710,7 +9710,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9722,12 +9722,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=370c1587090afc49",
+      "bom-ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=36d0eec98b1dacdc",
       "type": "library",
       "group": "org.apache.ws.xmlschema",
       "name": "xmlschema-core",
@@ -9784,7 +9784,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9796,12 +9796,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/xmlschema-core-2.3.2.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/xmlschema-core-2.3.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=65189179d1dc1880",
+      "bom-ref": "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=30cf5f88cb0edec1",
       "type": "library",
       "group": "net.java.dev.msv",
       "name": "xsdlib",
@@ -9850,7 +9850,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -9862,110 +9862,110 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar:net.java.dev.msv:xsdlib"
+          "value": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-6.6.2.jar:net.java.dev.msv:xsdlib"
         }
       ]
     },
     {
-      "bom-ref": "fea4da2c83853c1c",
+      "bom-ref": "d609131ad5fa000f",
       "type": "file",
-      "name": "/demojam-spring-boot-lw-sample-0.0.1-SNAPSHOT.jar",
+      "name": "/demojam-spring-boot-lw-sample-0.0.1.55eef6b-SNAPSHOT.jar",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "26bb8799ceb026b671604d0eba9a34e62fd2a3ed"
+          "content": "941b58f11590c5b2467008dc69452ca01effc1a8"
         },
         {
           "alg": "SHA-256",
-          "content": "f8f917ef7c7a238f7928c07d66ee6444bf2644c7f475f827ef8c5e3d479886df"
+          "content": "0a032cb8c12a72676217b68850bda2d8967ded3a1cd5e6a99e024b37ee93b8b7"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=c0406846bedd9cad",
+      "ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=0aa44c62652681e5",
       "dependsOn": [
-        "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=0158e8d921332e31",
-        "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=65189179d1dc1880"
+        "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=55f2ed1459f3e77f",
+        "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=30cf5f88cb0edec1"
       ]
     },
     {
-      "ref": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1-SNAPSHOT?package-id=1de0cda7368e4ba8",
+      "ref": "pkg:maven/com.redhat.lightwell/demojam-spring-boot-lw-sample@0.0.1.55eef6b-SNAPSHOT?package-id=da36a5a61e31ea44",
       "dependsOn": [
-        "pkg:maven/ch.qos.logback/logback-classic@1.2.12?package-id=cbb33f51f2d7e5bf",
-        "pkg:maven/ch.qos.logback/logback-core@1.2.12?package-id=e049015521716212",
-        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5?package-id=e10802194689bc6d",
-        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5?package-id=eb393682b0b408ca",
-        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5?package-id=2028372e736ed45e",
-        "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.13.5?package-id=306217cd797fbcc3",
-        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.13.5?package-id=1c4bacd725c76fd5",
-        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.13.5?package-id=18924c56d213a5c8",
-        "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-base@2.13.5?package-id=9493f56f8d16b4f7",
-        "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-json-provider@2.21.1?package-id=b800962bde4c774a",
-        "pkg:maven/com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations@2.13.5?package-id=212c6131d3282cc5",
-        "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.13.5?package-id=4412c5efb845c2f9",
-        "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=c0406846bedd9cad",
-        "pkg:maven/com.fasterxml/classmate@1.5.1?package-id=72c66f70b09f9c37",
-        "pkg:maven/com.sun.activation/jakarta.activation@1.2.2?package-id=16df9097043c4fe3",
-        "pkg:maven/com.sun.istack/istack-commons-runtime@3.0.12?package-id=4a6ff63e7dbc5e9e",
-        "pkg:maven/com.sun.xml.messaging.saaj/saaj-impl@1.5.3?package-id=e833c5c2f63b332f",
-        "pkg:maven/io.swagger.core.v3/swagger-annotations@2.2.9?package-id=fa8548df43a94566",
-        "pkg:maven/io.swagger.core.v3/swagger-core@2.2.9?package-id=bf12ede1fdf4fd9c",
-        "pkg:maven/io.swagger.core.v3/swagger-models@2.2.9?package-id=34438b22041c48b3",
-        "pkg:maven/jakarta.activation/jakarta.activation-api@1.2.2?package-id=b79777987196a76d",
-        "pkg:maven/jakarta.annotation/jakarta.annotation-api@1.3.5?package-id=4dce6e49faf6614b",
-        "pkg:maven/jakarta.jws/jakarta.jws-api@2.1.0?package-id=f91dc74f6fdab941",
-        "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2?package-id=4660ba2a2f1e7e08",
-        "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@2.1.6?package-id=b57d8acc60d9fcb2",
-        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@2.3.3?package-id=2c8092a2aa8a4fd5",
-        "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@1.4.2?package-id=980fdddf0a0a2eb7",
-        "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@2.3.3?package-id=e79e97c5f63d4163",
-        "pkg:maven/org.apache.commons/commons-lang3@3.12.0?package-id=12caab98c41962d4",
-        "pkg:maven/org.apache.cxf/cxf-core@3.6.9?package-id=f20ab1957b41a4fb",
-        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9?package-id=d5ff792f59dfa6fb",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9?package-id=cc503e96b88eeaa3",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9?package-id=60acb7bdbbded0b9",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9?package-id=107c9a03a1b39d60",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9?package-id=ba608e0a2e10d729",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9?package-id=1ff98bcdbb60ab00",
-        "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9?package-id=087afbc9c6cff66b",
-        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9?package-id=b02c8ce0c6e02677",
-        "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.2?package-id=8c58118e1daae2f8",
-        "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.17.2?package-id=532f83d316e1ce8f",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.83?package-id=2ee07c3bda1ac222",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@9.0.83?package-id=3a91734d5300243d",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@9.0.83?package-id=65430fe084c15ea8",
-        "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=370c1587090afc49",
-        "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?package-id=8802d07d08edb1b7",
-        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@2.3.9?package-id=ca8647a19c424ba1",
-        "pkg:maven/org.glassfish.jaxb/txw2@2.3.9?package-id=6788556433b07eaa",
-        "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final?package-id=4ba2ba8871c32057",
-        "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final?package-id=171f9df95f468354",
-        "pkg:maven/org.jvnet.staxex/stax-ex@1.8.3?package-id=b40d895ff8a7fced",
-        "pkg:maven/org.slf4j/jul-to-slf4j@1.7.36?package-id=8c2e4686dec26ab7",
-        "pkg:maven/org.slf4j/slf4j-api@1.7.36?package-id=cb9505f97a710cd7",
-        "pkg:maven/org.springdoc/springdoc-openapi-common@1.7.0?package-id=235daa00481d4eb5",
-        "pkg:maven/org.springdoc/springdoc-openapi-ui@1.7.0?package-id=37f315410255d19e",
-        "pkg:maven/org.springdoc/springdoc-openapi-webmvc-core@1.7.0?package-id=042275e28adc398e",
-        "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.7.18?package-id=b6c3080d56464cd6",
-        "pkg:maven/org.springframework.boot/spring-boot-jarmode-layertools@2.7.18?package-id=f64fe856a5e49a3c",
-        "pkg:maven/org.springframework.boot/spring-boot@2.7.18?package-id=c0e79ee2f50f094d",
-        "pkg:maven/org.springframework.security/spring-security-core@5.7.11?package-id=c7ddad1c585f313e",
-        "pkg:maven/org.springframework.security/spring-security-crypto@5.7.11?package-id=83d832ded284329b",
-        "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8?package-id=ccf54246e96ba681",
-        "pkg:maven/org.springframework.ws/spring-xml@3.1.8?package-id=9af472570c2f65d3",
-        "pkg:maven/org.springframework/spring-aop@5.3.31?package-id=ec2ce02256fb103b",
-        "pkg:maven/org.springframework/spring-beans@5.3.31?package-id=a227d2fbbdfc701c",
-        "pkg:maven/org.springframework/spring-context@5.3.31?package-id=31a07c2dd371ad20",
-        "pkg:maven/org.springframework/spring-core@5.3.18?package-id=eeb28718166fd7de",
-        "pkg:maven/org.springframework/spring-expression@5.3.31?package-id=9b4735d3408e90c2",
-        "pkg:maven/org.springframework/spring-jcl@5.3.31?package-id=a93729ee965637d6",
-        "pkg:maven/org.springframework/spring-oxm@5.3.31?package-id=c03bdf9711fc595e",
-        "pkg:maven/org.springframework/spring-web@5.3.31?package-id=8575adc82c1fd254",
-        "pkg:maven/org.springframework/spring-webmvc@5.3.31?package-id=f69f1e8f0205f593",
-        "pkg:maven/org.webjars/swagger-ui@4.18.2?package-id=9d7af4e5c59a8a48",
-        "pkg:maven/org.yaml/snakeyaml@1.30?package-id=43c40bbf3184fee9"
+        "pkg:maven/ch.qos.logback/logback-classic@1.2.12?package-id=0252b641dbd001a9",
+        "pkg:maven/ch.qos.logback/logback-core@1.2.12?package-id=e9290f919938b674",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5?package-id=d75fdd298af89ce1",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5?package-id=26c490ae009bab4c",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5?package-id=3b04e37d32ddc551",
+        "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.13.5?package-id=b27483e5221ba818",
+        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.13.5?package-id=17b03011dbbca6f1",
+        "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.13.5?package-id=8208521222e6461d",
+        "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-base@2.13.5?package-id=f9b630c73eceeda8",
+        "pkg:maven/com.fasterxml.jackson.jakarta.rs/jackson-jakarta-rs-json-provider@2.21.1?package-id=8f22b385658afd86",
+        "pkg:maven/com.fasterxml.jackson.module/jackson-module-jakarta-xmlbind-annotations@2.13.5?package-id=13cf54f9a81ce468",
+        "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.13.5?package-id=843e87e6fa557e2d",
+        "pkg:maven/com.fasterxml.woodstox/woodstox-core@6.6.2?package-id=0aa44c62652681e5",
+        "pkg:maven/com.fasterxml/classmate@1.5.1?package-id=c0509b6674add144",
+        "pkg:maven/com.sun.activation/jakarta.activation@1.2.2?package-id=e90a001e7209321d",
+        "pkg:maven/com.sun.istack/istack-commons-runtime@3.0.12?package-id=9257af7c93fa37ed",
+        "pkg:maven/com.sun.xml.messaging.saaj/saaj-impl@1.5.3?package-id=b4f493a4edfc3142",
+        "pkg:maven/io.swagger.core.v3/swagger-annotations@2.2.9?package-id=6a35f43da88729b5",
+        "pkg:maven/io.swagger.core.v3/swagger-core@2.2.9?package-id=d19b487bc9c74889",
+        "pkg:maven/io.swagger.core.v3/swagger-models@2.2.9?package-id=805533949848f17d",
+        "pkg:maven/jakarta.activation/jakarta.activation-api@1.2.2?package-id=6839b66a41ca9531",
+        "pkg:maven/jakarta.annotation/jakarta.annotation-api@1.3.5?package-id=f95dfd1e9e351e14",
+        "pkg:maven/jakarta.jws/jakarta.jws-api@2.1.0?package-id=b02d8d52b5e12b4d",
+        "pkg:maven/jakarta.validation/jakarta.validation-api@2.0.2?package-id=3bd4954d45cc4047",
+        "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@2.1.6?package-id=a95f5540e77db71b",
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@2.3.3?package-id=f62ca87556c0ae2c",
+        "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@1.4.2?package-id=6f3381b84b8430e0",
+        "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@2.3.3?package-id=fc684d3ef492b8f5",
+        "pkg:maven/org.apache.commons/commons-lang3@3.12.0?package-id=3ba04fd6716701cf",
+        "pkg:maven/org.apache.cxf/cxf-core@3.6.9.rhlw-00003?package-id=dfff30340f08e80c",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@3.6.9.rhlw-00003?package-id=ce26ae248e2865a7",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@3.6.9.rhlw-00003?package-id=042ec848e383cb89",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@3.6.9.rhlw-00003?package-id=713609c305cb69f8",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@3.6.9.rhlw-00003?package-id=9c083af6c5e0577c",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@3.6.9.rhlw-00003?package-id=17b7b3f1145b5114",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.6.9.rhlw-00003?package-id=6d713d5703537143",
+        "pkg:maven/org.apache.cxf/cxf-rt-security@3.6.9.rhlw-00003?package-id=b03edf96c7ae06ce",
+        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@3.6.9.rhlw-00003?package-id=66f806000f091eac",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.2?package-id=833c66e5688da496",
+        "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.17.2?package-id=8346f9de186e8b67",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.83?package-id=90e231b7560f9f75",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@9.0.83?package-id=b34fc29cc9d4377e",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@9.0.83?package-id=a06f78c92d5e8c02",
+        "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=36d0eec98b1dacdc",
+        "pkg:maven/org.codehaus.woodstox/stax2-api@4.2.2?package-id=936e47c05fe4078c",
+        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@2.3.9?package-id=f1e204ab974361d2",
+        "pkg:maven/org.glassfish.jaxb/txw2@2.3.9?package-id=7d3de568d46a9955",
+        "pkg:maven/org.hibernate.validator/hibernate-validator@6.2.5.Final?package-id=67070be28b28adb4",
+        "pkg:maven/org.jboss.logging/jboss-logging@3.4.3.Final?package-id=847a7b6012673fda",
+        "pkg:maven/org.jvnet.staxex/stax-ex@1.8.3?package-id=80f7d4616c7a20bd",
+        "pkg:maven/org.slf4j/jul-to-slf4j@1.7.36?package-id=a36510aceda0205d",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.36?package-id=5f3fc466663d8e4a",
+        "pkg:maven/org.springdoc/springdoc-openapi-common@1.7.0?package-id=28d71339cda3e854",
+        "pkg:maven/org.springdoc/springdoc-openapi-ui@1.7.0?package-id=518de865cc5da3a9",
+        "pkg:maven/org.springdoc/springdoc-openapi-webmvc-core@1.7.0?package-id=7b9031fa93535d7b",
+        "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.7.18?package-id=7a7b6bd409a0de0c",
+        "pkg:maven/org.springframework.boot/spring-boot-jarmode-layertools@2.7.18?package-id=742d19101886a340",
+        "pkg:maven/org.springframework.boot/spring-boot@2.7.18?package-id=5500942637cbe93a",
+        "pkg:maven/org.springframework.security/spring-security-core@5.7.11?package-id=b3d1fc8564fa059b",
+        "pkg:maven/org.springframework.security/spring-security-crypto@5.7.11?package-id=8661a80fbefec4c0",
+        "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8?package-id=aeb46cc55e7c8f9c",
+        "pkg:maven/org.springframework.ws/spring-xml@3.1.8?package-id=cd0b0004128306e5",
+        "pkg:maven/org.springframework/spring-aop@5.3.31?package-id=d94837a1684ffcad",
+        "pkg:maven/org.springframework/spring-beans@5.3.31?package-id=711e6f9ee849ebb6",
+        "pkg:maven/org.springframework/spring-context@5.3.31?package-id=6e9b639cc612c9fd",
+        "pkg:maven/org.springframework/spring-core@5.3.18?package-id=90e830489a9b8776",
+        "pkg:maven/org.springframework/spring-expression@5.3.31?package-id=b1790718ae620862",
+        "pkg:maven/org.springframework/spring-jcl@5.3.31?package-id=73d935c374a179c9",
+        "pkg:maven/org.springframework/spring-oxm@5.3.31?package-id=6fddb326c8fac65b",
+        "pkg:maven/org.springframework/spring-web@5.3.31?package-id=28a94a0f40b81d48",
+        "pkg:maven/org.springframework/spring-webmvc@5.3.31?package-id=c4fd51d41cbc39db",
+        "pkg:maven/org.webjars/swagger-ui@4.18.2?package-id=41b36a17d4b52c4a",
+        "pkg:maven/org.yaml/snakeyaml@1.30?package-id=8138a7c8e3c31d29"
       ]
     }
   ]
